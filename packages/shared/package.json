@@ -8,7 +8,14 @@
     "./constants/enums": "./src/constants/enums.ts",
     "./schemas/auth": "./src/schemas/auth.schema.ts",
     "./schemas/tenant": "./src/schemas/tenant.schema.ts",
-    "./schemas/order": "./src/schemas/order.schema.ts"
+    "./schemas/order": "./src/schemas/order.schema.ts",
+    "./schemas/wallet": "./src/schemas/wallet.schema.ts",
+    "./schemas/menu": "./src/schemas/menu.schema.ts",
+    "./schemas/schedule": "./src/schemas/schedule.schema.ts",
+    "./schemas/social": "./src/schemas/social.schema.ts",
+    "./domain/pricing": "./src/domain/pricing.ts",
+    "./domain/datetime": "./src/domain/datetime.ts",
+    "./domain/csv": "./src/domain/csv.ts"
   },
   "scripts": {
     "typecheck": "tsc --noEmit -p tsconfig.json"
