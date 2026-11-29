@@ -79,19 +79,19 @@
 
 ## Phase 4：React Native 行動端基礎設施（`apps/mobile`）
 
-- [ ] **Task 4.1：初始化 Expo SDK 52+（New Architecture + Hermes + NativeWind v4）**
+- [x] **Task 4.1：初始化 Expo SDK 52+（New Architecture + Hermes + NativeWind v4）**
   - `apps/mobile/package.json`
   - `apps/mobile/app.json`
   - `apps/mobile/tailwind.config.js`
-- [ ] **Task 4.2：建立 SecureStore 認證狀態、Fetch 攔截器與 MMKV 持久化 QueryClient**
+- [x] **Task 4.2：建立 SecureStore 認證狀態、Fetch 攔截器與 MMKV 持久化 QueryClient**
   - `apps/mobile/src/store/authStore.ts`
   - `apps/mobile/src/api/client.ts`
   - `apps/mobile/src/api/queryClient.ts`
-- [ ] **Task 4.3：建立根佈局、全域錯誤邊界與三層角色自動分流守衛**
+- [x] **Task 4.3：建立根佈局、全域錯誤邊界與三層角色自動分流守衛**
   - `apps/mobile/app/_layout.tsx`
   - `apps/mobile/src/components/ErrorBoundary.tsx`
   - `apps/mobile/src/realtime/useClassRealtime.ts`
-- [ ] **Task 4.4：實作多校多班級選擇登入頁與首次登入強制改名設密碼頁**
+- [x] **Task 4.4：實作多校多班級選擇登入頁與首次登入強制改名設密碼頁**
   - `apps/mobile/app/(auth)/login.tsx`
   - `apps/mobile/app/(auth)/setup.tsx`
 
