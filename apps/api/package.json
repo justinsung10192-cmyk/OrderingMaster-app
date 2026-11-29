@@ -9,6 +9,7 @@
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
+    "@hono/vercel": "^1.0.1",
     "@ordering-master/shared": "workspace:*",
     "@supabase/supabase-js": "^2.46.1",
     "hono": "^4.6.14",
