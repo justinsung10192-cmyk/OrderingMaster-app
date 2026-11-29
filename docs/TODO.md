@@ -99,20 +99,20 @@
 
 ## Phase 5：一般使用者（`user`）核心功能畫面
 
-- [ ] **Task 5.1：實作訂餐主頁（FlashList 週別/日期資料夾）與獨立 1 秒截止倒數元件**
+- [x] **Task 5.1：實作訂餐主頁（FlashList 週別/日期資料夾）與獨立 1 秒截止倒數元件**
   - `apps/mobile/app/(user)/_layout.tsx`
   - `apps/mobile/app/(user)/index.tsx`
   - `apps/mobile/src/components/CutoffCountdown.tsx`
-- [ ] **Task 5.2：實作原生 Reanimated 點餐客製選項抽屜（必選群組、加料、請客額度試算）**
+- [x] **Task 5.2：實作原生 Reanimated 點餐客製選項抽屜（必選群組、加料、請客額度試算）**
   - `apps/mobile/src/components/OrderBottomSheet.tsx`
   - `apps/mobile/src/api/hooks/useOrders.ts`
-- [ ] **Task 5.3：實作錢包餘額、交易帳本、5 分鐘高亮度 QR/PIN 憑證與同儕欠費**
+- [x] **Task 5.3：實作錢包餘額、交易帳本、5 分鐘高亮度 QR/PIN 憑證與同儕欠費**
   - `apps/mobile/app/(user)/wallet.tsx`
   - `apps/mobile/src/api/hooks/useWallet.ts`
-- [ ] **Task 5.4：實作下週店家許願投票頁與班級行事曆頁**
+- [x] **Task 5.4：實作下週店家許願投票頁與班級行事曆頁**
   - `apps/mobile/app/(user)/vote.tsx`
   - `apps/mobile/app/(user)/calendar.tsx`
-- [ ] **Task 5.5：實作個人設定、請假申請（09:00 UTC+8 檢核）、推薦店家與推播設定**
+- [x] **Task 5.5：實作個人設定、請假申請（09:00 UTC+8 檢核）、推薦店家與推播設定**
   - `apps/mobile/app/(user)/settings.tsx`
   - `apps/mobile/src/utils/media.ts`
 

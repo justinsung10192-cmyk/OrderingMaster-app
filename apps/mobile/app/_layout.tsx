@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { Stack, useRouter, useSegments } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { PersistQueryClientProvider } from '@tanstack/react-query-persist-client';
 import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { queryClient, queryPersister } from '@/api/queryClient';
@@ -56,10 +57,12 @@ function RootNavigator(): React.ReactElement | null {
 
 export default function RootLayout(): React.ReactElement {
   return (
-    <ErrorBoundary>
-      <PersistQueryClientProvider client={queryClient} persistOptions={{ persister: queryPersister }}>
-        <RootNavigator />
-      </PersistQueryClientProvider>
-    </ErrorBoundary>
+    <GestureHandlerRootView style={{ flex: 1 }}>
+      <ErrorBoundary>
+        <PersistQueryClientProvider client={queryClient} persistOptions={{ persister: queryPersister }}>
+          <RootNavigator />
+        </PersistQueryClientProvider>
+      </ErrorBoundary>
+    </GestureHandlerRootView>
   );
 }
