@@ -10,7 +10,7 @@
   - `package.json`
   - `pnpm-workspace.yaml`
   - `turbo.json`
-- [ ] **Task 1.2：定義多租戶角色列舉與核心資料型別**
+- [x] **Task 1.2：定義多租戶角色列舉與核心資料型別**
   - `packages/shared/package.json`
   - `packages/shared/src/constants/roles.ts`
   - `packages/shared/src/constants/enums.ts`
