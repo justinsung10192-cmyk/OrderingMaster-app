@@ -6,7 +6,7 @@
 
 ## Phase 1：Monorepo 骨架與共享領域核心（`packages/shared`）
 
-- [ ] **Task 1.1：初始化 Monorepo 工作區與 TypeScript 嚴格設定**
+- [x] **Task 1.1：初始化 Monorepo 工作區與 TypeScript 嚴格設定**
   - `package.json`
   - `pnpm-workspace.yaml`
   - `turbo.json`
