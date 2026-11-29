@@ -14,7 +14,7 @@
   - `packages/shared/package.json`
   - `packages/shared/src/constants/roles.ts`
   - `packages/shared/src/constants/enums.ts`
-- [ ] **Task 1.3：建立認證、租戶與訂餐 Zod 驗證模型**
+- [x] **Task 1.3：建立認證、租戶與訂餐 Zod 驗證模型**
   - `packages/shared/src/schemas/auth.schema.ts`
   - `packages/shared/src/schemas/tenant.schema.ts`
   - `packages/shared/src/schemas/order.schema.ts`
