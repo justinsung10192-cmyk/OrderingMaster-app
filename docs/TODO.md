@@ -31,16 +31,16 @@
 
 ## Phase 2：Supabase 多校多班級資料庫與原子帳務 RPC（`supabase/`）
 
-- [ ] **Task 2.1：建立租戶（`schools`, `classes`）、帳號與推播資料表**
+- [x] **Task 2.1：建立租戶（`schools`, `classes`）、帳號與推播資料表**
   - `supabase/migrations/0001_tenants_and_users.sql`
   - `supabase/seed_dev.sql`
-- [ ] **Task 2.2：建立店家、菜單、場次、訂單、帳務與核銷憑證資料表**
+- [x] **Task 2.2：建立店家、菜單、場次、訂單、帳務與核銷憑證資料表**
   - `supabase/migrations/0002_ordering_and_ledger.sql`
   - `supabase/migrations/0003_social_and_logs.sql`
-- [ ] **Task 2.3：實作統一鎖序之原子下單、退單與場次刪除退費 RPC**
+- [x] **Task 2.3：實作統一鎖序之原子下單、退單與場次刪除退費 RPC**
   - `supabase/migrations/0004_rpc_order_atomic.sql`
   - `supabase/migrations/0005_rpc_session_refund.sql`
-- [ ] **Task 2.4：實作 FIFO 自動抵欠儲值、現金結清、部分繳費與手動調帳 RPC**
+- [x] **Task 2.4：實作 FIFO 自動抵欠儲值、現金結清、部分繳費與手動調帳 RPC**
   - `supabase/migrations/0006_rpc_wallet_atomic.sql`
   - `supabase/migrations/0007_rls_policies.sql`
 

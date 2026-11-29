@@ -1,2 +1,13 @@
 .aider*
 .env
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+.turbo/
+
+# Environment
+*.local
