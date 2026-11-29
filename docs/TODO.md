@@ -120,22 +120,22 @@
 
 ## Phase 6：班級管理者（`class_admin`）與平台開發者（`admin`）畫面
 
-- [ ] **Task 6.1：實作班級管理者佈局與當日總覽儀表板（品項統計、值日生、CSV 分享匯出）**
+- [x] **Task 6.1：實作班級管理者佈局與當日總覽儀表板（品項統計、值日生、CSV 分享匯出）**
   - `apps/mobile/app/(class-admin)/_layout.tsx`
   - `apps/mobile/app/(class-admin)/dashboard.tsx`
-- [ ] **Task 6.2：實作 VisionCamera 原生 QR 掃碼 / 6 位 PIN / 座號現場核銷終端**
+- [x] **Task 6.2：實作 VisionCamera 原生 QR 掃碼 / 6 位 PIN / 座號現場核銷終端**
   - `apps/mobile/app/(class-admin)/verify.tsx`
   - `apps/mobile/src/components/VerifyResultCard.tsx`
-- [ ] **Task 6.3：實作週排程管理、一鍵公布、請客場次、放假日與每日固定店家設定**
+- [x] **Task 6.3：實作週排程管理、一鍵公布、請客場次、放假日與每日固定店家設定**
   - `apps/mobile/app/(class-admin)/schedule.tsx`
   - `apps/mobile/src/api/hooks/useSchedule.ts`
-- [ ] **Task 6.4：實作常駐店家菜單管理、每日內訂月菜單與 AI 拍照辨識匯入**
+- [x] **Task 6.4：實作常駐店家菜單管理、每日內訂月菜單與 AI 拍照辨識匯入**
   - `apps/mobile/app/(class-admin)/menu.tsx`
   - `apps/mobile/src/api/hooks/useMenu.ts`
-- [ ] **Task 6.5：實作班級治理中心（成員權限、請假審核、催繳複製、全班推播、備份還原）**
+- [x] **Task 6.5：實作班級治理中心（成員權限、請假審核、催繳複製、全班推播、備份還原）**
   - `apps/mobile/app/(class-admin)/governance.tsx`
   - `apps/mobile/app/(class-admin)/my-order.tsx`
-- [ ] **Task 6.6：實作平台開發者（`admin`）跨校跨班管理、首位班代指派與全域系統控制台**
+- [x] **Task 6.6：實作平台開發者（`admin`）跨校跨班管理、首位班代指派與全域系統控制台**
   - `apps/mobile/app/(platform-admin)/_layout.tsx`
   - `apps/mobile/app/(platform-admin)/schools.tsx`
   - `apps/mobile/app/(platform-admin)/tenants.tsx`

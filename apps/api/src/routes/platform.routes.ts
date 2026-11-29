@@ -46,6 +46,17 @@ platformRoutes.get('/platform/overview', async (c) => {
   });
 });
 
+// GET /platform/schools：列出所有學校（含班級）
+platformRoutes.get('/platform/schools', async (c) => {
+  const { data, error } = await supabase
+    .from('schools')
+    .select('id, school_code, school_name, is_active, classes(id, class_code, class_name, is_active)')
+    .order('school_code', { ascending: true });
+
+  if (error) return fail(c, 400, 'QUERY_FAILED', error.message);
+  return ok(c, { schools: data ?? [] });
+});
+
 // POST /platform/schools：建立學校
 platformRoutes.post('/platform/schools', async (c) => {
   const body = await c.req.json().catch(() => null);

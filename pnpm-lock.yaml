@@ -123,6 +123,9 @@ importers:
       react-native-svg:
         specifier: 15.8.0
         version: 15.8.0(react-native@0.76.5(@babel/core@7.29.16)(@babel/preset-env@7.29.14(@babel/core@7.29.16))(@types/react@18.3.32)(react@18.3.1))(react@18.3.1)
+      react-native-vision-camera:
+        specifier: ^4.6.0
+        version: 4.7.3(react-native-reanimated@3.16.7(@babel/core@7.29.16)(react-native@0.76.5(@babel/core@7.29.16)(@babel/preset-env@7.29.14(@babel/core@7.29.16))(@types/react@18.3.32)(react@18.3.1))(react@18.3.1))(react-native@0.76.5(@babel/core@7.29.16)(@babel/preset-env@7.29.14(@babel/core@7.29.16))(@types/react@18.3.32)(react@18.3.1))(react@18.3.1)
       tailwindcss:
         specifier: ^3.4.17
         version: 3.4.19(tsx@4.23.15)
@@ -3564,6 +3567,22 @@ packages:
     peerDependencies:
       react: '*'
       react-native: '*'
+
+  react-native-vision-camera@4.7.3:
+    resolution: {integrity: sha512-g1/neOyjSqn1kaAa2FxI/qp5KzNvPcF0bnQw6NntfbxH6tm0+8WFZszlgb5OV+iYlB6lFUztCbDtyz5IpL47OA==}
+    peerDependencies:
+      '@shopify/react-native-skia': '*'
+      react: '*'
+      react-native: '*'
+      react-native-reanimated: '*'
+      react-native-worklets-core: '*'
+    peerDependenciesMeta:
+      '@shopify/react-native-skia':
+        optional: true
+      react-native-reanimated:
+        optional: true
+      react-native-worklets-core:
+        optional: true
 
   react-native@0.76.5:
     resolution: {integrity: sha512-op2p2kB+lqMF1D7AdX4+wvaR0OPFbvWYs+VBE7bwsb99Cn9xISrLRLAgFflZedQsa5HvnOGrULhtnmItbIKVVw==}
@@ -8421,6 +8440,13 @@ snapshots:
       react: 18.3.1
       react-native: 0.76.5(@babel/core@7.29.16)(@babel/preset-env@7.29.14(@babel/core@7.29.16))(@types/react@18.3.32)(react@18.3.1)
       warn-once: 0.1.1
+
+  react-native-vision-camera@4.7.3(react-native-reanimated@3.16.7(@babel/core@7.29.16)(react-native@0.76.5(@babel/core@7.29.16)(@babel/preset-env@7.29.14(@babel/core@7.29.16))(@types/react@18.3.32)(react@18.3.1))(react@18.3.1))(react-native@0.76.5(@babel/core@7.29.16)(@babel/preset-env@7.29.14(@babel/core@7.29.16))(@types/react@18.3.32)(react@18.3.1))(react@18.3.1):
+    dependencies:
+      react: 18.3.1
+      react-native: 0.76.5(@babel/core@7.29.16)(@babel/preset-env@7.29.14(@babel/core@7.29.16))(@types/react@18.3.32)(react@18.3.1)
+    optionalDependencies:
+      react-native-reanimated: 3.16.7(@babel/core@7.29.16)(react-native@0.76.5(@babel/core@7.29.16)(@babel/preset-env@7.29.14(@babel/core@7.29.16))(@types/react@18.3.32)(react@18.3.1))(react@18.3.1)
 
   react-native@0.76.5(@babel/core@7.29.16)(@babel/preset-env@7.29.14(@babel/core@7.29.16))(@types/react@18.3.32)(react@18.3.1):
     dependencies:
