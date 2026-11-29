@@ -11,7 +11,6 @@
     "./schemas/order": "./src/schemas/order.schema.ts",
     "./schemas/wallet": "./src/schemas/wallet.schema.ts",
     "./schemas/menu": "./src/schemas/menu.schema.ts",
-    "./schemas/schedule": "./src/schemas/schedule.schema.ts",
     "./schemas/social": "./src/schemas/social.schema.ts",
     "./domain/pricing": "./src/domain/pricing.ts",
     "./domain/datetime": "./src/domain/datetime.ts",

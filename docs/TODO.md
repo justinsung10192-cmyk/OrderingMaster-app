@@ -18,11 +18,11 @@
   - `packages/shared/src/schemas/auth.schema.ts`
   - `packages/shared/src/schemas/tenant.schema.ts`
   - `packages/shared/src/schemas/order.schema.ts`
-- [ ] **Task 1.4：建立錢包、菜單、排程與協作 Zod 驗證模型**
+- [x] **Task 1.4：建立錢包、菜單與協作 Zod 驗證模型**（`schedule.schema.ts` 延後至 Task 3.5 隨 `schedule.routes.ts` 一併建立）
   - `packages/shared/src/schemas/wallet.schema.ts`
   - `packages/shared/src/schemas/menu.schema.ts`
   - `packages/shared/src/schemas/social.schema.ts`
-- [ ] **Task 1.5：實作計價純函式、UTC+8 時區日曆與 UTF-8 BOM CSV 建構器**
+- [x] **Task 1.5：實作計價純函式、UTC+8 時區日曆與 UTF-8 BOM CSV 建構器**
   - `packages/shared/src/domain/pricing.ts`
   - `packages/shared/src/domain/datetime.ts`
   - `packages/shared/src/domain/csv.ts`
