@@ -48,30 +48,30 @@
 
 ## Phase 3：Hono 強型別後端 API（`apps/api`）
 
-- [ ] **Task 3.1：初始化 Hono 應用與 Supabase / 密碼雜湊工具**
+- [x] **Task 3.1：初始化 Hono 應用與 Supabase / 密碼雜湊工具**
   - `apps/api/package.json`
   - `apps/api/src/index.ts`
   - `apps/api/src/lib/crypto.ts`
-- [ ] **Task 3.2：實作認證解析與三層角色權限守衛中介軟體（`admin` / `class_admin` / `user`）**
+- [x] **Task 3.2：實作認證解析與三層角色權限守衛中介軟體（`admin` / `class_admin` / `user`）**
   - `apps/api/src/lib/supabase.ts`
   - `apps/api/src/middleware/auth.ts`
   - `apps/api/src/middleware/requireRole.ts`
-- [ ] **Task 3.3：實作公開租戶查詢、登入、首次強制設定與推播 Token 路由**
+- [x] **Task 3.3：實作公開租戶查詢、登入、首次強制設定與推播 Token 路由**
   - `apps/api/src/routes/auth.routes.ts`
   - `apps/api/src/lib/push.ts`
-- [ ] **Task 3.4：實作平台開發者（`admin`）跨校跨班管理控制台路由**
+- [x] **Task 3.4：實作平台開發者（`admin`）跨校跨班管理控制台路由**
   - `apps/api/src/routes/platform.routes.ts`
   - `apps/api/src/routes/classAdmin.routes.ts`
-- [ ] **Task 3.5：實作場次瀏覽、原子下單/改單/退單與管理者代訂路由**
+- [x] **Task 3.5：實作場次瀏覽、原子下單/改單/退單與管理者代訂路由**
   - `apps/api/src/routes/orders.routes.ts`
   - `apps/api/src/routes/schedule.routes.ts`
-- [ ] **Task 3.6：實作錢包帳本、FIFO 儲值結清、同儕欠費與 5 分鐘 QR/PIN 核銷路由**
+- [x] **Task 3.6：實作錢包帳本、FIFO 儲值結清、同儕欠費與 5 分鐘 QR/PIN 核銷路由**
   - `apps/api/src/routes/wallet.routes.ts`
   - `apps/api/src/routes/verify.routes.ts`
-- [ ] **Task 3.7：實作常駐店家菜單、每日內訂月菜單與 Gemini/OpenAI 多模態辨識路由**
+- [x] **Task 3.7：實作常駐店家菜單、每日內訂月菜單與 Gemini/OpenAI 多模態辨識路由**
   - `apps/api/src/routes/menu.routes.ts`
   - `apps/api/src/routes/ai.routes.ts`
-- [ ] **Task 3.8：實作投票、請假（核准自動退單）、行事曆與每小時自動排程 Worker**
+- [x] **Task 3.8：實作投票、請假（核准自動退單）、行事曆與每小時自動排程 Worker**
   - `apps/api/src/routes/social.routes.ts`
   - `apps/api/src/cron/hourly.ts`
 
